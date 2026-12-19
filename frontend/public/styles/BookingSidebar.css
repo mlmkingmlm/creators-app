@@ -1,0 +1,249 @@
+
+/* Sidebar container */
+.booking-sidebar {
+    width: 266px;
+    min-width: 266px;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    background: #f5f6fa;
+    border: 1px solid #d5d5d8;
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+/* Hide scrollbar */
+.booking-sidebar::-webkit-scrollbar {
+    display: none;
+}
+
+.booking-sidebar {
+    scrollbar-width: none;
+}
+
+/* Brand */
+.booking-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 26px;
+    font-size: 16px;
+    color: #25252b;
+}
+
+.booking-brand strong{
+    font-size: 16px;
+    line-height: 24px;
+    color: #353241;
+    font-weight: 600;
+}
+
+.brand-icon {
+    width: 24px;
+    height: 24px;
+    background: #18171D;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+/* Labels */
+.website-label,
+.sidebar-label {
+    font-size: 12px;
+    font-weight: 400;
+    color: #6C6C77;
+    margin-bottom: 13px;
+}
+
+.sidebar-label {
+    margin-left: 9px;
+    margin-top: 0;
+}
+
+/* Website profile link */
+.website-link {
+    height: 56px;
+    min-height: 56px;
+    border: 1px solid #E2E0E6;
+    border-radius: 12px;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 11px;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.website-avatar,
+.profile-avatar {
+    width: 32px;
+    height: 32px;
+    background: #2B2B2B;
+    color: #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    flex-shrink: 0;
+    font-weight: 600;
+}
+
+.link-heading{
+    color: #353241;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Navigation */
+.booking-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 26px;
+}
+
+.booking-nav-link {
+    min-height: 42px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #3f4046;
+    font-size: 16px;
+    text-decoration: none;
+    background-color: transparent;
+    transition: background 0.2s ease;
+}
+
+.booking-nav-link i {
+    font-size: 16px;
+}
+
+.booking-nav-link:hover {
+    background: #ececf0;
+    color: #19191d;
+}
+
+.booking-nav-link.active {
+    background: #ffffff;
+    border: 1px solid #dedee2;
+    color: #19191d;
+}
+
+/* Notification */
+.notification-count {
+    margin-left: auto;
+    width: 19px;
+    height: 19px;
+    background: #e54b55;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 11px;
+}
+
+/* Bottom Profile */
+.sidebar-profile {
+    margin-top: auto;
+    min-height: 64px;
+    background: #ffffff;
+    border: 1px solid #dedee2;
+    border-radius: 12px;
+    padding: 9px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.sidebar-profile strong {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.sidebar-profile small {
+    display: block;
+    font-size: 10px;
+    color: #777982;
+    margin-top: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    max-width: 145px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .booking-sidebar {
+        width: 76px;
+        min-width: 76px;
+        padding: 20px 10px;
+    }
+
+    .booking-brand {
+        justify-content: center;
+    }
+
+    .booking-brand strong,
+    .website-label,
+    .website-link,
+    .sidebar-label,
+    .sidebar-profile > div {
+        display: none;
+    }
+
+    .booking-nav-link {
+        justify-content: center;
+        padding: 0;
+        font-size: 0;
+    }
+
+    .booking-nav-link i {
+        font-size: 18px;
+    }
+
+    .notification-count {
+        display: none;
+    }
+
+    .sidebar-profile {
+        justify-content: center;
+        padding: 5px;
+    }
+}
+
+.website-avatar,
+.profile-avatar {
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.website-avatar img,
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.sidebar-profile > div {
+    min-width: 0;
+}
+
+.sidebar-profile strong,
+.sidebar-profile small {
+    display: block;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}

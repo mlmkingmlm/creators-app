@@ -1,0 +1,151 @@
+.crop-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    background: rgba(20, 20, 25, 0.45);
+    backdrop-filter: blur(3px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.crop-modal {
+    width: 440px;
+    max-width: 100%;
+    background: #FFFFFF;
+    border: 1px solid #E2E0E6;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+    max-height: 500px;
+    overflow-y: auto;
+    /* Chrome, Edge, Safari */
+    scrollbar-width: none;
+
+    /* Firefox */
+    -ms-overflow-style: none;
+}
+
+.crop-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.crop-header h2 {
+    font-family: "Geist", sans-serif;
+    font-size: 22px;
+    font-weight: bold;
+    color: #353241;
+    margin: 0;
+    line-height: 100%;
+}
+
+.crop-close {
+    border: none;
+    background: transparent;
+    font-size: 28px;
+    color: #5F5F69;
+    cursor: pointer;
+}
+
+.crop-description {
+    font-size: 13px;
+    color: #5F5F69;
+    margin: 8px 0 20px;
+}
+
+.crop-container {
+    position: relative;
+    width: 376px;
+    height: 376px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.crop-zoom {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    font-size: 14px;
+    color: #353241;
+    justify-content: center;
+}
+
+.img-1 {
+    width: 13px;
+    height: 11px;
+}
+
+.img-2 {
+    width: 20px;
+    height: 20px;
+}
+
+.crop-zoom input {
+    flex: 1;
+    accent-color: #E2E0E6;
+    height: 4px;
+    border-radius: 999px;
+}
+
+.replace-photo{
+    border: none;
+    background-color: transparent;
+    text-decoration: underline;
+    font-size: 13px;
+    font-weight: 500;
+    color: #5F5F69;
+    cursor: pointer;
+}
+
+.crop-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.crop-actions button {
+    height: 45px;
+    padding: 14px 0px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.crop-cancel {
+    background: #FFFFFF;
+    color: #5F5F69;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    width: 158px;
+}
+
+.crop-save {
+    padding: 8px 24px;
+    background: #18171D;
+    border: 1px solid #18171D;
+    color: #FFFFFF;
+    width: 206px;
+}
+
+.crop-save:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+    .crop-modal {
+        padding: 24px;
+    }
+
+    .crop-container {
+        height: 260px;
+    }
+}
