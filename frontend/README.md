@@ -1,16 +1,101 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Creators App
 
-Currently, two official plugins are available:
+A responsive creator platform frontend built with React, Vite and Bootstrap. It provides creators with an interface to set up their website, manage their profile, and handle bookings and availability.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Live Demo
 
-## React Compiler
+[View Live Project](https://creators-app-snowy-eight.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- **Authentication UI** – Login, signup and password recovery flows.
+- **Profile Setup** – Add creator name, username and profile picture.
+- **Website Setup** – Preview and configure your creator website.
+- **Booking Dashboard** – Manage bookings through a dedicated dashboard.
+- **Availability Management** – Set working hours, prices and unavailable dates.
+- **Responsive Design** – User-friendly interface for desktop and mobile devices.
+- **Protected Routes** – Restrict dashboard pages to authenticated users.
+- **Persistent Data** – Store demo profile and session information using localStorage.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- React.js
+- Vite
+- JavaScript (ES6+)
+- Bootstrap 5
+- CSS3
+- React Router DOM
+- React Icons
+- Browser LocalStorage
+- Vercel
+
+## 📂 Project Structure
+
+```text
+creators-app/
+├── public/
+│   └── styles/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+├── vercel.json
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/mlmkingmlm/creators-app.git
+```
+
+### 2. Navigate to the project
+
+```bash
+cd frontend
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start development server
+
+```bash
+npm run dev
+```
+
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+## 🌐 Deployment
+
+This project is deployed using **Vercel**.
+
+Live URL: https://creators-app-snowy-eight.vercel.app/
+
+## ⚠️ Note
+
+This is a frontend-focused project. Authentication and profile data currently use browser localStorage for demonstration purposes. Production authentication requires a secure backend.
+
+## 👨‍💻 Author
+
+**Naveen Kumar**
+
+- GitHub: [@mlmkingmlm](https://github.com/mlmkingmlm)
+
+---
+
+⭐ If you like this project, consider giving it a star!
